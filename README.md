@@ -1,6 +1,6 @@
 # 个人主页
 
-Xiang Yuan 的单页个人主页：关于、项目、联系方式。
+Terry 的单页个人主页：关于、项目、联系方式。
 
 ## 内容
 
@@ -20,4 +20,4 @@ Xiang Yuan 的单页个人主页：关于、项目、联系方式。
 
 ## 作者
 
-Xiang Yuan — X: [@skyxxzam](https://x.com/skyxxzam) — skyxxzam@gmail.com — GitHub: [ruilin212](https://github.com/ruilin212)
+Terry — X: [@skyxxzam](https://x.com/skyxxzam) — skyxxzam@gmail.com — GitHub: [ruilin212](https://github.com/ruilin212)
