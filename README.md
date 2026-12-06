@@ -4,7 +4,7 @@ Terry 的个人主页：关于、项目、笔记、联系方式。纯静态单�
 
 ## 内容
 
-- 关于：简短自我介绍，Grok Builders 申请者（正在等审核）
+- 关于：简短自我介绍
 - 项目：5 个真实项目
   - [image-tools](https://github.com/ruilin212/image-tools)
   - [image-compress](https://github.com/ruilin212/image-compress)
